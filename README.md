@@ -16,7 +16,7 @@
 | :--- | :--- |
 | **Languages** | Python, SQL, C, C++, Java, TypeScript, JavaScript, Verilog |
 | **Data & Machine Learning** | Pandas, NumPy, scikit-learn, LightGBM, Google OR-Tools, BM25/TF-IDF RAG, Streamlit, Plotly, Power BI |
-| **Databases** | MySQL, SQLite, SQLAlchemy, SQL Server |
+| **Databases** | PostgreSQL, MySQL, SQLite, SQLAlchemy, SQL Server |
 | **Backend, IoT & Tooling** | FastAPI, Flask, Express, React, Angular, REST APIs, ESP32, MQTT, Docker, Linux, Git, JUnit 5, MkDocs |
 
 ---
@@ -27,7 +27,7 @@
 | :--- | :--- | :--- |
 | [`logistics-optimization-system`](https://github.com/wendelcso/logistics-optimization-system) | Python, LightGBM, OR-Tools, FastAPI, SQLite, Streamlit | Demand forecasting (`MAE 4.35`), OR-Tools CVRP routing, grounded Markdown policy RAG with line citations, autonomous tool-calling agent (read-only SQL, Open-Meteo Weather API, alert dispatch), and a 20-question before/after benchmark (`35.0% -> 95.0%`). |
 | [`erp-management-system`](https://github.com/wendelcso/erp-management-system) | TypeScript, Express, React, MySQL | Multi-module web ERP covering authentication, customers, suppliers, business units, employees, inventory movements, billing, and equipment maintenance with foreign-key relational constraints. |
-| [`cpp-mysql-management-system`](https://github.com/wendelcso/cpp-mysql-management-system) | C++, MySQL, SQL | Relational schema design and C++ MySQL client implementation developed for Database Systems I (BCC321 / UFOP). |
+| [`cpp-mysql-management-system`](https://github.com/wendelcso/cpp-mysql-management-system) | C++17, PostgreSQL (libpq), SQL | 19-table relational schema with referential constraints and interactive C++17 PostgreSQL/libpq CLI client developed for Database Systems I (BCC321 / UFOP). |
 | [`c-dynamic-programming-algorithms`](https://github.com/wendelcso/c-dynamic-programming-algorithms) | C++17, Python, CSV | Exact dynamic programming and branch-and-bound solvers for the Two-Dimensional 0-1 Knapsack Problem (2D-KP), paired with CLI instance generators, batch timing tools, and statistical plotting scripts. |
 | [`java-tdd-money`](https://github.com/wendelcso/java-tdd-money) | Java 17, JUnit 5, Maven, GitHub Actions | Multi-currency arithmetic case study implemented incrementally through strict Red-Green-Refactor TDD cycles with automated Maven CI checks. |
 | [`c-cpu-memory-simulator`](https://github.com/wendelcso/c-cpu-memory-simulator) | C | Stored-program virtual CPU simulator progressing from flat RAM (TP1) to a 4-level LRU cache hierarchy (TP2) and 5-level memory/disk storage with interrupt handling and hit/miss telemetry (TP3). |
