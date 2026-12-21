@@ -19,9 +19,10 @@ Computer Science undergraduate at the Federal University of Ouro Preto (UFOP) an
 **Undergraduate Researcher — IoT & Data Software (`Apr 2026 – Present`)**  
 *MineDeBug / UFOP (FAPEMIG — Advisor: Prof. Alan Kardek Rego Segundo)*
 
-- Real-time industrial telemetry software development and adaptation for remote data access.
-- Sensor integration and ESP32 communication over MQTT and APIs.
-- Operational data modeling and SQL persistence paired with an Angular web interface.
+- Modularized ESP32 automotive telemetry firmware (`include/` and `src/`), separating the asynchronous `ELM327` state-machine driver from the high-level AT command API (`elm327-api`).
+- Implemented binary flash persistence over `LittleFS` with `CRC-8 SMBUS` integrity checks and boot fallback (`BleSettingsStorage` / `BLE 4.0 GATT`) to recover from missing, truncated, or corrupted config files.
+- Built a 22-test C++17 native host-testing suite (`g++` + `Makefile` with `Arduino`, `LittleFS/FS`, and `BLEDevice` mocks) validating flash/CRC-8/BLE, ELM327 FIFO/watchdog flows, and `SAE J1939` (`PGN`/`SPN`) decoding without hardware.
+- Maintained API and SVG state-machine documentation with `MkDocs` deployed continuously to Cloudflare Workers, alongside MQTT/SQL/Angular remote telemetry integration.
 
 ## Technical Stack
 
@@ -30,7 +31,7 @@ Computer Science undergraduate at the Federal University of Ouro Preto (UFOP) an
 | **Languages** | Python, SQL, C, C++, Java, TypeScript, JavaScript |
 | **Data & AI** | Pandas, NumPy, scikit-learn, LightGBM, Google OR-Tools, RAG (BM25/TF-IDF), Streamlit, Plotly, Power BI |
 | **Databases** | PostgreSQL, MySQL, SQLite, SQL Server, SQLAlchemy |
-| **Backend, IoT & Tooling** | FastAPI, Flask, Express, React, Angular, REST APIs, ESP32, MQTT, AWS, Docker, Linux, Git, JUnit 5, MkDocs |
+| **Backend, IoT & Tooling** | FastAPI, Flask, Express, React, Angular, REST APIs, ESP32, MQTT, BLE GATT, LittleFS, SAE J1939, Cloudflare Workers, AWS, Docker, Linux, Git, JUnit 5, MkDocs |
 
 ## Education & Languages
 
